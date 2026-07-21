@@ -1,0 +1,602 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Шапка */
+header {
+    background: linear-gradient(135deg, #1a237e, #0d47a1);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 2em;
+    animation: spin 10s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.logo-text {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-size: 1em;
+    transition: all 0.3s;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    color: white;
+    background: rgba(255,255,255,0.1);
+    transform: translateY(-2px);
+}
+
+.contact-btn {
+    background: #ff6f00;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255,111,0,0.4);
+}
+
+.contact-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(255,111,0,0.6);
+    background: #e65100;
+}
+
+/* Герой-блок */
+.hero {
+    background: linear-gradient(135deg, #1565c0, #0d47a1);
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+    top: -100px;
+    right: -100px;
+    animation: floatBubble 20s infinite;
+}
+
+@keyframes floatBubble {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(-50px, 50px); }
+}
+
+.hero-content {
+    max-width: 500px;
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-content h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.hero-btn {
+    background: #ff6f00;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 6px 25px rgba(255,111,0,0.5);
+}
+
+.hero-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 40px rgba(255,111,0,0.7);
+}
+
+.hero-image {
+    font-size: 8em;
+    animation: floatMachine 3s ease-in-out infinite;
+}
+
+@keyframes floatMachine {
+    0%, 100% { transform: translateY(0) rotate(-5deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+.floating-machine {
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    padding: 40px;
+    backdrop-filter: blur(10px);
+}
+
+/* Секция услуг */
+.services {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.services h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 50px;
+    color: #1a237e;
+    animation: fadeInUp 1s ease-out;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: white;
+    padding: 40px 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+    animation: fadeInUp 1s ease-out;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+.service-icon {
+    font-size: 3.5em;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #1a237e;
+}
+
+.service-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Секция машин */
+.machines {
+    background: #e3f2fd;
+    padding: 80px 20px;
+}
+
+.machines h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 50px;
+    color: #1a237e;
+}
+
+.machines-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+}
+
+.machine-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+    border: 2px solid transparent;
+}
+
+.machine-card:hover {
+    transform: scale(1.05);
+    border-color: #1565c0;
+    box-shadow: 0 10px 30px rgba(21,101,192,0.2);
+}
+
+.machine-icon {
+    font-size: 3em;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.machine-card h3 {
+    font-size: 1.3em;
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+.machine-card p {
+    font-size: 0.9em;
+    color: #666;
+}
+
+.machine-note {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 1.2em;
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+/* Зоны работы */
+.areas {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.areas h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 50px;
+    color: #1a237e;
+}
+
+.areas-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.area-item {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+    border-left: 5px solid #1565c0;
+}
+
+.area-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.area-icon {
+    font-size: 3em;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.area-item h3 {
+    font-size: 1.5em;
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+.area-item p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.areas-note {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 1.2em;
+    color: #0d47a1;
+    font-weight: bold;
+    background: #e3f2fd;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Футер */
+footer {
+    background: #1a237e;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    opacity: 0.8;
+}
+
+.footer-content p:first-child {
+    font-size: 1.1em;
+    font-weight: bold;
+    opacity: 1;
+}
+
+/* Анимации */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Модальное окно */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(5px);
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-content {
+    background: white;
+    margin: 5% auto;
+    padding: 0;
+    width: 90%;
+    max-width: 550px;
+    border-radius: 25px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    animation: slideDown 0.5s ease;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100px) scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+
+.modal-header {
+    background: linear-gradient(135deg, #1a237e, #0d47a1);
+    padding: 25px 30px;
+    border-radius: 25px 25px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.modal-header h2 {
+    font-size: 1.8em;
+}
+
+.close-btn {
+    font-size: 2.5em;
+    cursor: pointer;
+    transition: all 0.3s;
+    color: white;
+    line-height: 1;
+}
+
+.close-btn:hover {
+    transform: rotate(90deg) scale(1.2);
+    color: #ff6f00;
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    transition: all 0.3s;
+}
+
+.contact-item:hover {
+    background: #e3f2fd;
+    transform: translateX(5px);
+}
+
+.contact-icon {
+    font-size: 2em;
+    min-width: 50px;
+}
+
+.contact-item h3 {
+    color: #1a237e;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.contact-item p {
+    color: #555;
+    line-height: 1.6;
+    margin: 2px 0;
+}
+
+.phone-hidden {
+    color: #999;
+    font-style: italic;
+}
+
+.show-phone-btn {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: all 0.3s;
+    margin-top: 8px;
+}
+
+.show-phone-btn:hover {
+    background: #388E3C;
+    transform: scale(1.05);
+}
+
+.modal-note {
+    margin-top: 25px;
+    padding: 15px;
+    background: #fff3e0;
+    border-radius: 15px;
+    text-align: center;
+    color: #e65100;
+    font-weight: bold;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2em;
+    }
+    
+    .hero-image {
+        font-size: 4em;
+    }
+    
+    .services-grid,
+    .machines-grid,
+    .areas-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .modal-content {
+        width: 95%;
+        margin: 10% auto;
+    }
+    
+    .modal-header h2 {
+        font-size: 1.3em;
+    }
+}
+/* Мобильное меню */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2em;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+    
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 0;
+    }
+    
+    nav.active {
+        display: flex;
+    }
+    
+    nav a, nav button {
+        width: 100%;
+        text-align: center;
+    }
+}

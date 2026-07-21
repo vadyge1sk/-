@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ремонт стиральных машин | Мастер Эдуард</title>
+    <meta name="description" content="Профессиональный ремонт стиральных машин в Краснодаре, Краснодарском крае и Адыгее. Мастер Эдуард, выезд в день обращения.">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Для правильного отображения на мобильных -->
+    <meta name="theme-color" content="#1a237e">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">🔧</span>
+                <span class="logo-text">РемСтиль</span>
+            </div>
+            <nav>
+                <a href="#services">Услуги</a>
+                <a href="#machines">Стиральные машины</a>
+                <a href="#areas">Зоны работы</a>
+                <button class="contact-btn" onclick="openModal()">📞 Контакты</button>
+            </nav>
+            <!-- Мобильное меню -->
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Профессиональный ремонт <br>стиральных машин</h1>
+            <p>Быстро, качественно, с гарантией</p>
+            <button class="hero-btn" onclick="openModal()">Связаться с мастером</button>
+        </div>
+        <div class="hero-image">
+            <div class="floating-machine">
+                <span>🧺</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <h2>Наши услуги</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🔩</div>
+                <h3>Диагностика</h3>
+                <p>Бесплатная диагностика неисправностей</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🛠️</div>
+                <h3>Ремонт</h3>
+                <p>Замена ТЭНов, подшипников, насосов и электроники</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🧼</div>
+                <h3>Профилактика</h3>
+                <p>Чистка фильтров, удаление накипи, профилактика поломок</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">⚡</div>
+                <h3>Электрика</h3>
+                <p>Ремонт плат управления, проводки и датчиков</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Стиральные машины -->
+    <section id="machines" class="machines">
+        <h2>Ремонт любых брендов</h2>
+        <div class="machines-grid">
+            <div class="machine-card">
+                <div class="machine-icon">🧺</div>
+                <h3>LG</h3>
+                <p>Прямой привод, инверторные двигатели</p>
+            </div>
+            <div class="machine-card">
+                <div class="machine-icon">🧺</div>
+                <h3>Samsung</h3>
+                <p>EcoBubble, технология Q-Drum</p>
+            </div>
+            <div class="machine-card">
+                <div class="machine-icon">🧺</div>
+                <h3>Bosch</h3>
+                <p>Немецкое качество, любые модели</p>
+            </div>
+            <div class="machine-card">
+                <div class="machine-icon">🧺</div>
+                <h3>Indesit</h3>
+                <p>Бюджетный сегмент, быстрый ремонт</p>
+            </div>
+            <div class="machine-card">
+                <div class="machine-icon">🧺</div>
+                <h3>Whirlpool</h3>
+                <p>Американские и европейские модели</p>
+            </div>
+            <div class="machine-card">
+                <div class="machine-icon">🧺</div>
+                <h3>Другие бренды</h3>
+                <p>Electrolux, Zanussi, Candy, Ariston и другие</p>
+            </div>
+        </div>
+        <div class="machine-note">
+            <p>⭐ Работаем со всеми марками и моделями стиральных машин</p>
+        </div>
+    </section>
+
+    <!-- Зоны работы -->
+    <section id="areas" class="areas">
+        <h2>Мы работаем</h2>
+        <div class="areas-container">
+            <div class="area-item">
+                <span class="area-icon">🏙️</span>
+                <h3>Краснодар</h3>
+                <p>Выезд по всему городу</p>
+            </div>
+            <div class="area-item">
+                <span class="area-icon">🌆</span>
+                <h3>Краснодарский край</h3>
+                <p>Сочи, Новороссийск, Армавир, Ейск и другие города</p>
+            </div>
+            <div class="area-item">
+                <span class="area-icon">🏔️</span>
+                <h3>Республика Адыгея</h3>
+                <p>Майкоп, Адыгейск, Тахтамукайский район</p>
+            </div>
+        </div>
+        <div class="areas-note">
+            <p>🚗 Выезд мастера в день обращения! Работаем без выходных</p>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 РемСтиль - Ремонт стиральных машин</p>
+            <p>Мастер Эдуард | Профессиональный ремонт с гарантией</p>
+        </div>
+    </footer>
+
+    <!-- Модальное окно контактов -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>📞 Контактная информация</h2>
+                <span class="close-btn" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">👤</span>
+                        <div>
+                            <h3>Мастер</h3>
+                            <p>Эдуард</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div>
+                            <h3>Телефон</h3>
+                            <p class="phone-hidden">Номер скрыт для защиты от спама</p>
+                            <button class="show-phone-btn" onclick="showPhone()">Показать номер</button>
+                            <p id="phoneDisplay" style="display: none; font-weight: bold; color: #4CAF50; margin-top: 10px;">
+                                +7 (900) 123-45-67
+                            </p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h3>Зоны работы</h3>
+                            <p>📍 Краснодар</p>
+                            <p>📍 Краснодарский край</p>
+                            <p>📍 Республика Адыгея</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">⏰</span>
+                        <div>
+                            <h3>Режим работы</h3>
+                            <p>Ежедневно: 9:00 - 21:00</p>
+                            <p>Выезд в день обращения</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-note">
+                    <p>💡 Напишите или позвоните - отвечу на все вопросы!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <!-- Яндекс.Метрика (для отслеживания посещений) -->
+    <script>
+        // Добавьте сюда код Яндекс.Метрики, если нужно
+        console.log('Сайт загружен!');
+    </script>
+</body>
+</html>
